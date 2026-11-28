@@ -73,7 +73,7 @@
   function card(p, inModal) {
     const art = document.createElement("article");
     art.className = "post";
-    const imgs = p.slides.map((s, i) => `<img src="${s}" alt="${esc(p.title)} – Slide ${i + 1}" ${i && !inModal ? 'loading="lazy"' : ""}>`).join("");
+    const imgs = p.slides.map((s, i) => `<img src="${s}" alt="${esc(p.title)} – Slide ${i + 1}" draggable="false" ${i && !inModal ? 'loading="lazy"' : ""}>`).join("");
     const dots = p.slides.map((_, i) => `<span class="dot${i ? "" : " on"}"></span>`).join("");
     const long = p.caption.split("\n").length > 2 || p.caption.length > 110;
     art.innerHTML = `
@@ -108,7 +108,9 @@
     L.onclick = () => track.scrollBy({ left: -track.clientWidth, behavior: "smooth" });
     R.onclick = () => track.scrollBy({ left: track.clientWidth, behavior: "smooth" });
     art.slide = (d) => track.scrollBy({ left: d * track.clientWidth, behavior: "smooth" });
-    $(".like", art).onclick = (e) => e.currentTarget.classList.toggle("on");
+    const like = $(".like", art);
+    like.onclick = () => like.classList.toggle("on");
+    track.addEventListener("dblclick", () => like.classList.add("on"));
     const more = $(".more", art);
     if (more) more.onclick = () => { $(".caption", art).classList.remove("clamp"); more.remove(); };
     return art;
@@ -137,15 +139,44 @@
   // Modal
   const modal = $("#modal"), mbody = $("#mbody");
   let mcard = null;
+  const isMobile = () => window.matchMedia("(max-width: 760px)").matches;
+  let io = null;
   function openPost(i) {
     current = i;
     const p = POSTS[i];
     mbody.innerHTML = "";
-    mcard = card(p, true);
-    mbody.appendChild(mcard);
+    if (io) { io.disconnect(); io = null; }
     modal.hidden = false;
-    modal.scrollTop = 0;
     document.body.style.overflow = "hidden";
+    if (isMobile()) {
+      // Wie Instagram am Handy: Feed ab dem angetippten Post, hoch/runter wischen zwischen Posts
+      const list = inSection().includes(p) ? inSection() : [p];
+      const s = SECTIONS.find((x) => x.id === p.section);
+      $("#mtitle").textContent = s ? s.label : "Beiträge";
+      modal.classList.add("asfeed");
+      list.forEach((q) => {
+        const c = card(q, false);
+        c.dataset.id = q.id;
+        mbody.appendChild(c);
+      });
+      mcard = mbody.querySelector(`[data-id="${p.id}"]`);
+      modal.scrollTop = 0;
+      requestAnimationFrame(() => { if (mcard) modal.scrollTop = mcard.offsetTop - $("#mbar").offsetHeight; });
+      io = new IntersectionObserver((es) => {
+        es.forEach((e) => {
+          if (e.isIntersecting) {
+            const k = POSTS.findIndex((x) => x.id === e.target.dataset.id);
+            if (k >= 0) { current = k; mcard = e.target; history.replaceState(null, "", "#" + POSTS[k].id); }
+          }
+        });
+      }, { root: modal, threshold: 0.6 });
+      mbody.querySelectorAll(".post").forEach((c) => io.observe(c));
+    } else {
+      modal.classList.remove("asfeed");
+      mcard = card(p, true);
+      mbody.appendChild(mcard);
+      modal.scrollTop = 0;
+    }
     if (location.hash !== "#" + p.id) history.replaceState(null, "", "#" + p.id);
     const list = inSection().length ? inSection() : POSTS;
     const k = list.indexOf(p);
@@ -153,6 +184,8 @@
     $("#mnext").hidden = k < 0 || k >= list.length - 1;
   }
   function closePost() {
+    if (io) { io.disconnect(); io = null; }
+    modal.classList.remove("asfeed");
     modal.hidden = true;
     mbody.innerHTML = "";
     mcard = null;
@@ -166,6 +199,7 @@
     if (n) openPost(POSTS.indexOf(n));
   }
   $("#mclose").onclick = closePost;
+  $("#mback").onclick = closePost;
   $("#mprev").onclick = () => step(-1);
   $("#mnext").onclick = () => step(1);
   modal.addEventListener("click", (e) => { if (e.target === modal) closePost(); });

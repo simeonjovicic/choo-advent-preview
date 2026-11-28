@@ -101,9 +101,10 @@ img { display: block; }
 .phead .who { font-weight: 600; line-height: 1.2; }
 .phead .loc { font-size: 12px; color: var(--muted); font-weight: 400; }
 .car { position: relative; background: #000; }
-.track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; aspect-ratio: 3 / 4; }
+.track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; aspect-ratio: 3 / 4;
+  -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; touch-action: pan-x pan-y; }
 .track::-webkit-scrollbar { display: none; }
-.track img { flex: none; width: 100%; height: 100%; object-fit: cover; scroll-snap-align: start; }
+.track img { flex: none; width: 100%; height: 100%; object-fit: cover; scroll-snap-align: start; scroll-snap-stop: always; -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }
 .cbtn {
   position: absolute; top: 50%; translate: 0 -50%; width: 30px; height: 30px; border-radius: 50%;
   background: rgba(255,255,255,.85); color: #111; font-size: 20px; line-height: 30px; text-align: center;
@@ -141,6 +142,7 @@ img { display: block; }
 .mbody .post .pbody { grid-column: 2; overflow-y: auto; align-self: start; max-height: 100%; }
 .mbody .caption.clamp { -webkit-line-clamp: unset; display: block; }
 .mbody .more { display: none; }
+.mbar { display: none; }
 .mclose { position: fixed; top: 12px; right: 18px; color: #fff; font-size: 26px; z-index: 2; }
 .mnav { position: fixed; top: 50%; translate: 0 -50%; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,.9); color: #111; font-size: 28px; line-height: 38px; z-index: 2; }
 .mnav.prev { left: 14px; } .mnav.next { right: 14px; }
@@ -163,6 +165,17 @@ img { display: block; }
   .mbody .post .track { max-height: none; }
   .mbody .post .phead { border-bottom: 0; }
   .mclose { color: var(--fg); top: 8px; right: 12px; }
+  .modal.asfeed .mclose, .modal.asfeed .mnav { display: none; }
+  .modal.asfeed .mbar {
+    display: flex; align-items: center; gap: 10px; position: fixed; top: 0; left: 0; right: 0; z-index: 3; height: 48px;
+    padding: 0 12px; background: var(--bg); border-bottom: 1px solid var(--line); font-weight: 600; font-size: 16px;
+  }
+  .modal.asfeed .mbar button { font-size: 30px; line-height: 1; padding: 0 8px 4px 0; }
+  .modal.asfeed { overscroll-behavior: contain; }
+  .modal.asfeed .mbody { padding-top: 48px; }
+  .modal.asfeed .mbody .post { border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+  .modal.asfeed .mbody .caption.clamp { display: -webkit-box; -webkit-line-clamp: 2; }
+  .modal.asfeed .mbody .more { display: inline; }
   .mnav { top: auto; bottom: 14px; translate: none; box-shadow: 0 1px 6px rgba(0,0,0,.25); }
   .mnav.prev { left: 14px; } .mnav.next { right: 14px; }
 }
