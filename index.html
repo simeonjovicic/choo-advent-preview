@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Choo Advent Vorschau</title>
+<meta name="description" content="Entwurfs-Vorschau der Instagram-Posts für den Choo Advent 2026.">
+<link rel="icon" href="img/avatar.jpg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="banner">Entwurfs-Vorschau · Choo Advent 2026 · keine offizielle Instagram-Seite</div>
+
+<main class="wrap">
+  <header class="profile">
+    <div class="avatar-ring"><img class="avatar" src="img/avatar.jpg" alt="Choo Logo"></div>
+    <div class="pinfo">
+      <div class="uname">choo.asiamarket</div>
+      <ul class="stats" id="stats"></ul>
+      <div class="bio">
+        <strong>Choo Foodstore</strong><br>
+        Asia Supermarkt am Naschmarkt 🐼<br>
+        🎄 Advent 2026: 24 Türchen · 24 Angebote<br>
+        📍 Linke Wienzeile 54, 1060 Wien
+      </div>
+    </div>
+  </header>
+
+  <nav class="highlights" id="highlights" aria-label="Bereiche"></nav>
+
+  <div class="tabbar">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="views" role="group" aria-label="Ansicht">
+      <button class="vbtn active" data-view="grid" aria-label="Raster" title="Raster">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      </button>
+      <button class="vbtn" data-view="feed" aria-label="Feed" title="Feed">
+        <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="12" rx="1"/><path d="M4 19h16M4 22h10"/></svg>
+      </button>
+    </div>
+  </div>
+  <p class="secinfo" id="secinfo"></p>
+
+  <section id="grid" class="grid"></section>
+  <section id="feed" class="feed" hidden></section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <button class="mclose" id="mclose" aria-label="Schließen">✕</button>
+  <button class="mnav prev" id="mprev" aria-label="Vorheriger Post">‹</button>
+  <div class="mbody" id="mbody"></div>
+  <button class="mnav next" id="mnext" aria-label="Nächster Post">›</button>
+</div>
+
+<footer class="foot">Choo Foodstore · Linke Wienzeile 54 · 1060 Wien · Entwürfe, nicht veröffentlicht</footer>
+
+<script src="data/posts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
