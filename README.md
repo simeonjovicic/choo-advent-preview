@@ -5,9 +5,7 @@ Entwürfe, nicht veröffentlicht. Keine offizielle Instagram-Seite.
 
 ## Inhalt
 - **Ankündigung**: 6 Bildwelten für den Start-Post „24 Türchen. 24 Angebote.“
-- **Favoriten**: Top 3 Stile für die täglichen Türchen-Posts (je Hello Panda + Shin Ramyun)
-- **Weitere Stile**: 2 weitere ausgearbeitete Stile
-- **Erste Entwürfe**: 19 frühe Stil-Entwürfe
+- **Türchen**: alle Stile für die täglichen Türchen-Posts aus allen Runden (Runde 4 mit Hello Panda + Shin Ramyun, dazu die Entwürfe aus Runde 1–3)
 
 Einzelne Posts lassen sich direkt verlinken: `…/#r4-N_abreisskalender-hellopanda`
 
