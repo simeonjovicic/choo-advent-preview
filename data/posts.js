@@ -2,12 +2,12 @@ window.SECTIONS = [
  {
   "id": "ankuendigung",
   "label": "Ankündigung",
-  "info": "Der erste Post: 24 Türchen, 24 Angebote. Sechs Bildwelten zur Auswahl."
+  "info": "Der erste Post: 24 Tage, 24 Angebote. Ausgewählt: A2 Dampfkorb-Baum."
  },
  {
   "id": "tuerchen",
-  "label": "Türchen",
-  "info": "Alle Stile für die täglichen Türchen-Posts aus allen Runden, neueste zuerst. Runde 4 ist jeweils mit Hello Panda (Tag 3) und Shin Ramyun (Tag 8) umgesetzt."
+  "label": "Tage",
+  "info": "Alle Stile für die täglichen Angebots-Posts aus allen Runden, neueste zuerst. Runde 4 ist jeweils mit Hello Panda (Tag 3) und Shin Ramyun (Tag 8) umgesetzt."
  }
 ];
 window.POSTS = [
@@ -23,21 +23,21 @@ window.POSTS = [
    "img/ank-1_tuerchenwand/3.jpg"
   ],
   "thumb": "img/ank-1_tuerchenwand/1_t.jpg",
-  "caption": "24 Türchen. 24 Angebote. 🎄🐼\nAb 1. Dezember öffnen wir hier jeden Werktag ein Türchen – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
+  "caption": "24 Tage. 24 Angebote. 🎄🐼\nAb 1. Dezember gibt’s hier jeden Werktag ein neues Angebot – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
  },
  {
   "id": "ank-2_dampfkorb_baum",
   "section": "ankuendigung",
   "title": "Ankündigung · Dampfkorb-Baum",
-  "note": "Christbaum aus Dim-Sum-Körben.",
-  "tag": "A2",
+  "note": "✓ Ausgewählt · Christbaum aus Dim-Sum-Körben.",
+  "tag": "A2 ✓",
   "slides": [
    "img/ank-2_dampfkorb_baum/1.jpg",
    "img/ank-2_dampfkorb_baum/2.jpg",
    "img/ank-2_dampfkorb_baum/3.jpg"
   ],
   "thumb": "img/ank-2_dampfkorb_baum/1_t.jpg",
-  "caption": "24 Türchen. 24 Angebote. 🎄🐼\nAb 1. Dezember öffnen wir hier jeden Werktag ein Türchen – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
+  "caption": "24 Tage. 24 Angebote. 🎄🐼\nAb 1. Dezember gibt’s hier jeden Werktag ein neues Angebot – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
  },
  {
   "id": "ank-3_choo_winterabend",
@@ -51,7 +51,7 @@ window.POSTS = [
    "img/ank-3_choo_winterabend/3.jpg"
   ],
   "thumb": "img/ank-3_choo_winterabend/1_t.jpg",
-  "caption": "24 Türchen. 24 Angebote. 🎄🐼\nAb 1. Dezember öffnen wir hier jeden Werktag ein Türchen – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
+  "caption": "24 Tage. 24 Angebote. 🎄🐼\nAb 1. Dezember gibt’s hier jeden Werktag ein neues Angebot – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
  },
  {
   "id": "ank-4_laternen_gang",
@@ -65,7 +65,7 @@ window.POSTS = [
    "img/ank-4_laternen_gang/3.jpg"
   ],
   "thumb": "img/ank-4_laternen_gang/1_t.jpg",
-  "caption": "24 Türchen. 24 Angebote. 🎄🐼\nAb 1. Dezember öffnen wir hier jeden Werktag ein Türchen – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
+  "caption": "24 Tage. 24 Angebote. 🎄🐼\nAb 1. Dezember gibt’s hier jeden Werktag ein neues Angebot – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
  },
  {
   "id": "ank-5_riesen_24",
@@ -79,7 +79,7 @@ window.POSTS = [
    "img/ank-5_riesen_24/3.jpg"
   ],
   "thumb": "img/ank-5_riesen_24/1_t.jpg",
-  "caption": "24 Türchen. 24 Angebote. 🎄🐼\nAb 1. Dezember öffnen wir hier jeden Werktag ein Türchen – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
+  "caption": "24 Tage. 24 Angebote. 🎄🐼\nAb 1. Dezember gibt’s hier jeden Werktag ein neues Angebot – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
  },
  {
   "id": "ank-6_hongbao_flatlay",
@@ -93,7 +93,7 @@ window.POSTS = [
    "img/ank-6_hongbao_flatlay/3.jpg"
   ],
   "thumb": "img/ank-6_hongbao_flatlay/1_t.jpg",
-  "caption": "24 Türchen. 24 Angebote. 🎄🐼\nAb 1. Dezember öffnen wir hier jeden Werktag ein Türchen – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
+  "caption": "24 Tage. 24 Angebote. 🎄🐼\nAb 1. Dezember gibt’s hier jeden Werktag ein neues Angebot – samstags sogar zwei.\n\nSo holst du dir das Angebot:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile den Tagespost in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\n\nNur am Tag des Posts gültig · jedes Angebot 1× pro Person · solange der Vorrat reicht · sonntags geschlossen\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #weihnachten #wien1060"
  },
  {
   "id": "r4-A_papier_tuerchen-hellopanda",
@@ -107,7 +107,7 @@ window.POSTS = [
    "img/r4-A_papier_tuerchen-hellopanda/3.jpg"
   ],
   "thumb": "img/r4-A_papier_tuerchen-hellopanda/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r4-A_papier_tuerchen-shin",
@@ -121,7 +121,7 @@ window.POSTS = [
    "img/r4-A_papier_tuerchen-shin/3.jpg"
   ],
   "thumb": "img/r4-A_papier_tuerchen-shin/1_t.jpg",
-  "caption": "Türchen 8 🎁🍜\nHeute: Shin Ramyun, jede Sorte, 2+1 gratis!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #shinramyun #ramen"
+  "caption": "Tag 8 🎁🍜\nHeute: Shin Ramyun, jede Sorte, 2+1 gratis!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #shinramyun #ramen"
  },
  {
   "id": "r4-F_dampfkorb-hellopanda",
@@ -135,7 +135,7 @@ window.POSTS = [
    "img/r4-F_dampfkorb-hellopanda/3.jpg"
   ],
   "thumb": "img/r4-F_dampfkorb-hellopanda/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r4-F_dampfkorb-shin",
@@ -149,7 +149,7 @@ window.POSTS = [
    "img/r4-F_dampfkorb-shin/3.jpg"
   ],
   "thumb": "img/r4-F_dampfkorb-shin/1_t.jpg",
-  "caption": "Türchen 8 🎁🍜\nHeute: Shin Ramyun, jede Sorte, 2+1 gratis!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #shinramyun #ramen"
+  "caption": "Tag 8 🎁🍜\nHeute: Shin Ramyun, jede Sorte, 2+1 gratis!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #shinramyun #ramen"
  },
  {
   "id": "r4-M_gachapon-hellopanda",
@@ -163,7 +163,7 @@ window.POSTS = [
    "img/r4-M_gachapon-hellopanda/3.jpg"
   ],
   "thumb": "img/r4-M_gachapon-hellopanda/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r4-M_gachapon-shin",
@@ -177,7 +177,7 @@ window.POSTS = [
    "img/r4-M_gachapon-shin/3.jpg"
   ],
   "thumb": "img/r4-M_gachapon-shin/1_t.jpg",
-  "caption": "Türchen 8 🎁🍜\nHeute: Shin Ramyun, jede Sorte, 2+1 gratis!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #shinramyun #ramen"
+  "caption": "Tag 8 🎁🍜\nHeute: Shin Ramyun, jede Sorte, 2+1 gratis!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #shinramyun #ramen"
  },
  {
   "id": "r4-N_abreisskalender-hellopanda",
@@ -191,7 +191,7 @@ window.POSTS = [
    "img/r4-N_abreisskalender-hellopanda/3.jpg"
   ],
   "thumb": "img/r4-N_abreisskalender-hellopanda/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r4-N_abreisskalender-shin",
@@ -205,7 +205,7 @@ window.POSTS = [
    "img/r4-N_abreisskalender-shin/3.jpg"
   ],
   "thumb": "img/r4-N_abreisskalender-shin/1_t.jpg",
-  "caption": "Türchen 8 🎁🍜\nHeute: Shin Ramyun, jede Sorte, 2+1 gratis!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #shinramyun #ramen"
+  "caption": "Tag 8 🎁🍜\nHeute: Shin Ramyun, jede Sorte, 2+1 gratis!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #shinramyun #ramen"
  },
  {
   "id": "r4-S_minimal_typo-hellopanda",
@@ -219,7 +219,7 @@ window.POSTS = [
    "img/r4-S_minimal_typo-hellopanda/3.jpg"
   ],
   "thumb": "img/r4-S_minimal_typo-hellopanda/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r4-S_minimal_typo-shin",
@@ -233,7 +233,7 @@ window.POSTS = [
    "img/r4-S_minimal_typo-shin/3.jpg"
   ],
   "thumb": "img/r4-S_minimal_typo-shin/1_t.jpg",
-  "caption": "Türchen 8 🎁🍜\nHeute: Shin Ramyun, jede Sorte, 2+1 gratis!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #shinramyun #ramen"
+  "caption": "Tag 8 🎁🍜\nHeute: Shin Ramyun, jede Sorte, 2+1 gratis!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #shinramyun #ramen"
  },
  {
   "id": "r123-M_gachapon",
@@ -247,7 +247,7 @@ window.POSTS = [
    "img/r123-M_gachapon/3.jpg"
   ],
   "thumb": "img/r123-M_gachapon/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-N_abreisskalender",
@@ -261,7 +261,7 @@ window.POSTS = [
    "img/r123-N_abreisskalender/3.jpg"
   ],
   "thumb": "img/r123-N_abreisskalender/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-O_rubbellos",
@@ -275,7 +275,7 @@ window.POSTS = [
    "img/r123-O_rubbellos/3.jpg"
   ],
   "thumb": "img/r123-O_rubbellos/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-P_schneekugel",
@@ -289,7 +289,7 @@ window.POSTS = [
    "img/r123-P_schneekugel/3.jpg"
   ],
   "thumb": "img/r123-P_schneekugel/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-Q_flash_foto",
@@ -303,7 +303,7 @@ window.POSTS = [
    "img/r123-Q_flash_foto/3.jpg"
   ],
   "thumb": "img/r123-Q_flash_foto/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-R_kawaii_sticker",
@@ -317,7 +317,7 @@ window.POSTS = [
    "img/r123-R_kawaii_sticker/3.jpg"
   ],
   "thumb": "img/r123-R_kawaii_sticker/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-S_minimal_typo",
@@ -331,7 +331,7 @@ window.POSTS = [
    "img/r123-S_minimal_typo/3.jpg"
   ],
   "thumb": "img/r123-S_minimal_typo/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-F_dampfkorb",
@@ -345,7 +345,7 @@ window.POSTS = [
    "img/r123-F_dampfkorb/3.jpg"
   ],
   "thumb": "img/r123-F_dampfkorb/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-G_glueckskeks",
@@ -359,7 +359,7 @@ window.POSTS = [
    "img/r123-G_glueckskeks/3.jpg"
   ],
   "thumb": "img/r123-G_glueckskeks/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-H_scherenschnitt",
@@ -373,7 +373,7 @@ window.POSTS = [
    "img/r123-H_scherenschnitt/3.jpg"
   ],
   "thumb": "img/r123-H_scherenschnitt/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-I_nachts_bei_choo",
@@ -387,7 +387,7 @@ window.POSTS = [
    "img/r123-I_nachts_bei_choo/3.jpg"
   ],
   "thumb": "img/r123-I_nachts_bei_choo/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-J_bogen_podest",
@@ -401,7 +401,7 @@ window.POSTS = [
    "img/r123-J_bogen_podest/3.jpg"
   ],
   "thumb": "img/r123-J_bogen_podest/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-K_retro_wien",
@@ -415,7 +415,7 @@ window.POSTS = [
    "img/r123-K_retro_wien/3.jpg"
   ],
   "thumb": "img/r123-K_retro_wien/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-L_panorama_schiebetuer",
@@ -429,7 +429,7 @@ window.POSTS = [
    "img/r123-L_panorama_schiebetuer/3.jpg"
   ],
   "thumb": "img/r123-L_panorama_schiebetuer/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-A_papier_tuerchen",
@@ -443,7 +443,7 @@ window.POSTS = [
    "img/r123-A_papier_tuerchen/3.jpg"
   ],
   "thumb": "img/r123-A_papier_tuerchen/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-B_panda_illustration",
@@ -457,7 +457,7 @@ window.POSTS = [
    "img/r123-B_panda_illustration/3.jpg"
   ],
   "thumb": "img/r123-B_panda_illustration/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-C_choo_ladentuer",
@@ -471,7 +471,7 @@ window.POSTS = [
    "img/r123-C_choo_ladentuer/3.jpg"
   ],
   "thumb": "img/r123-C_choo_ladentuer/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-D_hongbao_umschlag",
@@ -485,7 +485,7 @@ window.POSTS = [
    "img/r123-D_hongbao_umschlag/3.jpg"
   ],
   "thumb": "img/r123-D_hongbao_umschlag/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  },
  {
   "id": "r123-E_3d_panda_welt",
@@ -499,6 +499,6 @@ window.POSTS = [
    "img/r123-E_3d_panda_welt/3.jpg"
   ],
   "thumb": "img/r123-E_3d_panda_welt/1_t.jpg",
-  "caption": "Türchen 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
+  "caption": "Tag 3 🎁🐼\nHeute: Hello Panda gratis ab €19 Einkauf!\n\nSo holst du’s dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hellopanda"
  }
 ];

@@ -23,7 +23,7 @@
     const n = (id) => POSTS.filter((p) => p.section === id).length;
     const slides = POSTS.reduce((a, p) => a + p.slides.length, 0);
     $("#stats").innerHTML =
-      `<li><b>${n("ankuendigung")}</b> Ankündigungen</li><li><b>${n("tuerchen")}</b> Türchen</li><li><b>${slides}</b> Slides</li>`;
+      `<li><b>${n("ankuendigung")}</b> Ankündigungen</li><li><b>${n("tuerchen")}</b> Tagesposts</li><li><b>${slides}</b> Slides</li>`;
   }
 
   function highlights() {
