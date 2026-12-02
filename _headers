@@ -5,3 +5,9 @@
 
 /img/*
   Cache-Control: public, max-age=86400
+
+/tage/*
+  Cache-Control: public, max-age=300
+
+/data/*
+  Cache-Control: no-cache

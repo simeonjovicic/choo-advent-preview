@@ -1,20 +1,19 @@
-# Choo Advent 2026 – Instagram-Vorschau
+# Choo Advent 2026 – Tagesposts
 
-Statische Vorschau der Instagram-Entwürfe für den Choo-Adventskalender (Profil-Grid, Karussells zum Durchwischen, Feed-Ansicht).
-Entwürfe, nicht veröffentlicht. Keine offizielle Instagram-Seite.
+Interne Seite zum Posten der täglichen Advent-Posts (Tag 1–24):
+- jede Slide in **Originalqualität** (1080 × 1440, bytegleich zur Vorlage, keine Neukomprimierung)
+- pro Tag **alle Slides als ZIP** (unkomprimiert gespeichert) inkl. Caption
+- am Handy **„In Fotos sichern“** über das Teilen-Menü
+- **Caption kopieren** mit einem Tipp
 
-## Inhalt
-- **Ankündigung**: 6 Bildwelten für den Start-Post „24 Tage. 24 Angebote.“ (ausgewählt: A2 Dampfkorb-Baum)
-- **Tage**: alle Stile für die täglichen Angebots-Posts aus allen Runden (Runde 4 mit Hello Panda + Shin Ramyun, dazu die Entwürfe aus Runde 1–3)
+Direktlink auf einen Tag: `…/#tag-08`. Ohne Link springt die Seite zum heutigen Tag.
 
-Einzelne Posts lassen sich direkt verlinken: `…/#r4-N_abreisskalender-hellopanda`
+## Aktualisieren
+`_werkzeug/tool/build_site.py` kopiert fertige Tage aus `Advent/tage/tagNN/` nach `tage/` und schreibt `data/tage.js`. Danach committen und pushen.
 
 ## Cloudflare Pages
 - Framework preset: **None**
 - Build command: *(leer lassen)*
 - Build output directory: **/**
 
-Kein Build nötig, reines HTML/CSS/JS. `_headers` setzt `noindex`, damit die Seite nicht in Suchmaschinen auftaucht.
-
-## Lokal ansehen
-`index.html` im Browser öffnen.
+`_headers` setzt `noindex`, damit die Seite nicht in Suchmaschinen auftaucht.

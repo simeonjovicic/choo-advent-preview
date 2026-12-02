@@ -1,227 +1,198 @@
 (function () {
   "use strict";
-  const POSTS = window.POSTS || [];
-  const SECTIONS = window.SECTIONS || [];
+  const TAGE = window.TAGE || [];
   const $ = (s, el = document) => el.querySelector(s);
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const pad = (n) => String(n).padStart(2, "0");
   const ICON = {
-    multi: '<svg class="multi" viewBox="0 0 24 24" fill="#fff"><path d="M19 3H9a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Z"/><path d="M5 7v12a2 2 0 0 0 2 2h12" fill="none" stroke="#fff" stroke-width="2"/></svg>',
-    heart: '<svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.4 7.6 3.6 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.6 0 5.8 3.6 4.5 7.1-1.8 4.8-9.3 9.4-9.3 9.4Z"/></svg>',
-    comment: '<svg viewBox="0 0 24 24"><path d="M20.7 16.9A9 9 0 1 0 17 20.6L21 21Z"/></svg>',
-    share: '<svg viewBox="0 0 24 24"><path d="M22 3 9.2 10.1M22 3l-7 18-3.8-8.9L2 9.6Z"/></svg>',
-    save: '<svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V3h14Z"/></svg>'
+    dl: '<svg viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>',
+    photos: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/></svg>',
+    zip: '<svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M11 9h2M11 12h2M11 15h2"/></svg>',
+    copy: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>'
   };
 
-  let section = SECTIONS[0] ? SECTIONS[0].id : "";
-  let view = "grid";
-  let current = -1;
+  // Heute (Wiener Zeit) innerhalb 1.–24.12.2026
+  const ymd = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Vienna" }).format(new Date());
+  const heute = ymd.startsWith("2026-12-") ? Number(ymd.slice(8, 10)) : 0;
 
-  const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const fmtCaption = (t) => esc(t).replace(/([#@][\wäöüÄÖÜß.]+[\wäöüÄÖÜß])/g, '<span class="h">$1</span>');
-  const inSection = () => POSTS.filter((p) => p.section === section);
+  // Bilder als Dateien teilen (Handy: "Bilder sichern" in Fotos) — nur wo der Browser das kann
+  const touch = window.matchMedia("(pointer: coarse)").matches;
+  let canShareFiles = false;
+  try {
+    canShareFiles = touch && !!navigator.canShare && navigator.canShare({ files: [new File([new Blob()], "x.jpg", { type: "image/jpeg" })] });
+  } catch (e) { canShareFiles = false; }
 
-  function stats() {
-    const n = (id) => POSTS.filter((p) => p.section === id).length;
-    const slides = POSTS.reduce((a, p) => a + p.slides.length, 0);
-    $("#stats").innerHTML =
-      `<li><b>${n("ankuendigung")}</b> Ankündigungen</li><li><b>${n("tuerchen")}</b> Tagesposts</li><li><b>${slides}</b> Slides</li>`;
+  const toastEl = $("#toast");
+  let toastT = 0;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastT);
+    toastT = setTimeout(() => toastEl.classList.remove("show"), 2200);
   }
 
-  function highlights() {
-    const el = $("#highlights");
-    el.innerHTML = "";
-    SECTIONS.forEach((s) => {
-      const first = POSTS.find((p) => p.section === s.id);
-      if (!first) return;
-      const b = document.createElement("button");
-      b.className = "hl" + (s.id === section ? " active" : "");
-      b.innerHTML = `<div class="ring"><img src="${first.thumb}" alt=""></div><span>${esc(s.label)}</span>`;
-      b.onclick = () => setSection(s.id);
-      el.appendChild(b);
-    });
+  function chips() {
+    const el = $("#chips");
+    el.innerHTML = TAGE.map((d) => {
+      const cls = ["chip", d.status, d.n === heute ? "heute" : ""].join(" ");
+      const label = d.status === "sonntag" ? "So" : d.n;
+      const title = d.status === "sonntag" ? `${d.datum} geschlossen` : `Tag ${d.n} · ${d.datum}` + (d.status === "in_arbeit" ? " (in Arbeit)" : "");
+      return `<a class="${cls}" href="#tag-${pad(d.n)}" title="${esc(title)}">${label}</a>`;
+    }).join("");
   }
 
-  function tabs() {
-    const el = $("#tabs");
-    el.innerHTML = "";
-    SECTIONS.forEach((s) => {
-      if (!POSTS.some((p) => p.section === s.id)) return;
-      const b = document.createElement("button");
-      b.className = "tab" + (s.id === section ? " active" : "");
-      b.setAttribute("role", "tab");
-      b.textContent = s.label;
-      b.onclick = () => setSection(s.id);
-      el.appendChild(b);
-    });
-    const s = SECTIONS.find((x) => x.id === section);
-    $("#secinfo").textContent = s ? s.info : "";
-  }
-
-  function grid() {
-    const el = $("#grid");
-    el.innerHTML = "";
-    inSection().forEach((p) => {
-      const t = document.createElement("button");
-      t.className = "tile";
-      t.setAttribute("aria-label", p.title);
-      t.innerHTML = `<img src="${p.thumb}" alt="${esc(p.title)}" loading="lazy">${ICON.multi}` +
-        (p.tag ? `<span class="tag">${esc(p.tag)}</span>` : "") + `<span class="label">${esc(p.title)}</span>`;
-      t.onclick = () => openPost(POSTS.indexOf(p));
-      el.appendChild(t);
-    });
-  }
-
-  function card(p, inModal) {
+  function dayCard(d) {
     const art = document.createElement("article");
-    art.className = "post";
-    const imgs = p.slides.map((s, i) => `<img src="${s}" alt="${esc(p.title)} – Slide ${i + 1}" draggable="false" ${i && !inModal ? 'loading="lazy"' : ""}>`).join("");
-    const dots = p.slides.map((_, i) => `<span class="dot${i ? "" : " on"}"></span>`).join("");
-    const long = p.caption.split("\n").length > 2 || p.caption.length > 110;
+    art.id = `tag-${pad(d.n)}`;
+    const badge = d.n === heute ? '<span class="badge">Heute</span>' : "";
+    const offer = d.angebote.length ? `<div class="doffer">${d.angebote.map(esc).join(" · ")}</div>` : "";
+    if (d.status === "sonntag") {
+      art.className = "day mini sonntag";
+      art.innerHTML = `<div class="dhead"><span class="dnum">${d.n}</span><span class="ddate">${esc(d.datum)}</span>${badge}<span class="state">Sonntag · geschlossen, kein Post</span></div>`;
+      return art;
+    }
+    if (d.status !== "fertig") {
+      art.className = "day mini in_arbeit";
+      art.innerHTML = `<div class="dhead"><span class="dnum">Tag ${d.n}</span><span class="ddate">${esc(d.datum)}</span>${badge}<span class="state">wird gerade erstellt</span>${offer}</div>`;
+      return art;
+    }
+    art.className = "day";
+    const k = d.slides.length;
+    const imgs = d.slides.map((s, i) => `<img src="${s}" alt="Tag ${d.n}, Slide ${i + 1}" draggable="false" loading="lazy" decoding="async">`).join("");
+    const dots = d.slides.map((_, i) => `<span class="${i ? "" : "on"}"></span>`).join("");
+    const singles = d.slides.map((s, i) => `<a href="${s}" download>Slide ${i + 1}</a>`).join("");
     art.innerHTML = `
-      <div class="phead"><img src="img/avatar.jpg" alt=""><div><div class="who">choo.asiamarket</div><div class="loc">Choo Foodstore · Wien</div></div></div>
-      <div class="car">
-        <div class="track">${imgs}</div>
-        <span class="count">1/${p.slides.length}</span>
-        <button class="cbtn l" aria-label="Zurück" hidden>‹</button>
-        <button class="cbtn r" aria-label="Weiter">›</button>
-      </div>
-      <div class="pbody">
-        <div class="actions">
-          <button class="like" aria-label="Gefällt mir">${ICON.heart}</button>${ICON.comment}${ICON.share}
-          <div class="sp">${dots}</div>${ICON.save}
+      <div class="dhead"><span class="dnum">Tag ${d.n}</span><span class="ddate">${esc(d.datum)}</span>${badge}${offer}</div>
+      <div class="dbody">
+        <div class="car">
+          <div class="track">${imgs}</div>
+          <button class="cbtn l" aria-label="Vorherige Slide" hidden>‹</button>
+          <button class="cbtn r" aria-label="Nächste Slide">›</button>
+          <div class="cbar"><span class="count">1/${k}</span><div class="dots">${dots}</div><a class="slidedl" href="${d.slides[0]}" download>${ICON.dl}<span>Slide 1 laden</span></a></div>
         </div>
-        <div class="caption${long && !inModal ? " clamp" : ""}"><b>choo.asiamarket</b> ${fmtCaption(p.caption)}</div>
-        ${long && !inModal ? '<button class="more">mehr</button>' : ""}
-        <div class="note"><b>${esc(p.title)}</b><br>${esc(p.note)}</div>
-        <div class="when">Entwurf · nicht veröffentlicht</div>
+        <div class="side">
+          <div class="btns">
+            ${canShareFiles ? `<button class="btn primary grow share">${ICON.photos}In Fotos sichern <small>(${k} Slides)</small></button>` : ""}
+            <a class="btn ${canShareFiles ? "" : "primary "}grow" href="${d.zip}" download>${ICON.zip}Alle Slides (ZIP) <small>${String(d.zip_mb).replace(".", ",")} MB</small></a>
+          </div>
+          <div class="single">Einzeln: ${singles}</div>
+          <div class="capbox">
+            <div class="caphead"><span>Caption</span><button class="btn copy">${ICON.copy}<span>Kopieren</span></button></div>
+            <pre class="cap">${esc(d.caption)}</pre>
+          </div>
+        </div>
       </div>`;
-    const track = $(".track", art), L = $(".cbtn.l", art), R = $(".cbtn.r", art), cnt = $(".count", art);
-    const ds = art.querySelectorAll(".dot");
-    const idx = () => Math.round(track.scrollLeft / track.clientWidth);
+
+    // Karussell
+    const track = $(".track", art), L = $(".cbtn.l", art), R = $(".cbtn.r", art), cnt = $(".count", art), dl = $(".slidedl", art);
+    const ds = art.querySelectorAll(".dots span");
     const upd = () => {
-      const i = idx();
+      const i = Math.max(0, Math.min(k - 1, Math.round(track.scrollLeft / track.clientWidth)));
       L.hidden = i <= 0;
-      R.hidden = i >= p.slides.length - 1;
-      cnt.textContent = `${i + 1}/${p.slides.length}`;
-      ds.forEach((d, k) => d.classList.toggle("on", k === i));
+      R.hidden = i >= k - 1;
+      cnt.textContent = `${i + 1}/${k}`;
+      ds.forEach((x, j) => x.classList.toggle("on", j === i));
+      dl.href = d.slides[i];
+      dl.querySelector("span").textContent = `Slide ${i + 1} laden`;
     };
     track.addEventListener("scroll", () => requestAnimationFrame(upd), { passive: true });
     L.onclick = () => track.scrollBy({ left: -track.clientWidth, behavior: "smooth" });
     R.onclick = () => track.scrollBy({ left: track.clientWidth, behavior: "smooth" });
-    art.slide = (d) => track.scrollBy({ left: d * track.clientWidth, behavior: "smooth" });
-    const like = $(".like", art);
-    like.onclick = () => like.classList.toggle("on");
-    track.addEventListener("dblclick", () => like.classList.add("on"));
-    const more = $(".more", art);
-    if (more) more.onclick = () => { $(".caption", art).classList.remove("clamp"); more.remove(); };
+
+    // Caption kopieren
+    const copyBtn = $(".copy", art);
+    copyBtn.onclick = async () => {
+      const ok = await copyText(d.caption);
+      if (ok) {
+        copyBtn.classList.add("done");
+        copyBtn.querySelector("span").textContent = "Kopiert";
+        toast(`Caption Tag ${d.n} kopiert`);
+        setTimeout(() => { copyBtn.classList.remove("done"); copyBtn.querySelector("span").textContent = "Kopieren"; }, 2500);
+      } else {
+        selectText($(".cap", art));
+        toast("Text markiert – jetzt kopieren");
+      }
+    };
+
+    // In Fotos sichern (Teilen-Menü mit den Original-Dateien)
+    const shareBtn = $(".share", art);
+    if (shareBtn) {
+      let files = null;
+      const load = () => (files = files || Promise.all(d.slides.map(async (s, i) => {
+        const r = await fetch(s);
+        if (!r.ok) throw new Error(s);
+        return new File([await r.blob()], `Choo_Tag${pad(d.n)}_${i + 1}.jpg`, { type: "image/jpeg" });
+      })));
+      art.preload = load;
+      shareBtn.onclick = async () => {
+        try {
+          const f = await load();
+          await navigator.share({ files: f });
+        } catch (e) {
+          if (e && e.name === "AbortError") return;
+          files = null;
+          toast("Teilen nicht möglich – bitte ZIP oder einzelne Slides laden");
+        }
+      };
+    }
     return art;
   }
 
-  function feed() {
-    const el = $("#feed");
-    el.innerHTML = "";
-    inSection().forEach((p) => el.appendChild(card(p, false)));
+  async function copyText(t) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(t);
+        return true;
+      }
+    } catch (e) { /* Fallback unten */ }
+    const ta = document.createElement("textarea");
+    ta.value = t;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, t.length);
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    return ok;
+  }
+  function selectText(el) {
+    const r = document.createRange();
+    r.selectNodeContents(el);
+    const s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
   }
 
   function render() {
-    highlights(); tabs();
-    $("#grid").hidden = view !== "grid";
-    $("#feed").hidden = view !== "feed";
-    if (view === "grid") grid(); else feed();
-    document.querySelectorAll(".vbtn").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
-  }
-
-  function setSection(id) {
-    section = id;
-    render();
-    $(".tabbar").scrollIntoView({ behavior: "smooth", block: "start" });
-  }
-
-  // Modal
-  const modal = $("#modal"), mbody = $("#mbody");
-  let mcard = null;
-  const isMobile = () => window.matchMedia("(max-width: 760px)").matches;
-  let io = null;
-  function openPost(i) {
-    current = i;
-    const p = POSTS[i];
-    mbody.innerHTML = "";
-    if (io) { io.disconnect(); io = null; }
-    modal.hidden = false;
-    document.body.style.overflow = "hidden";
-    if (isMobile()) {
-      // Wie Instagram am Handy: Feed ab dem angetippten Post, hoch/runter wischen zwischen Posts
-      const list = inSection().includes(p) ? inSection() : [p];
-      const s = SECTIONS.find((x) => x.id === p.section);
-      $("#mtitle").textContent = s ? s.label : "Beiträge";
-      modal.classList.add("asfeed");
-      list.forEach((q) => {
-        const c = card(q, false);
-        c.dataset.id = q.id;
-        mbody.appendChild(c);
-      });
-      mcard = mbody.querySelector(`[data-id="${p.id}"]`);
-      modal.scrollTop = 0;
-      requestAnimationFrame(() => { if (mcard) modal.scrollTop = mcard.offsetTop - $("#mbar").offsetHeight; });
-      io = new IntersectionObserver((es) => {
-        es.forEach((e) => {
-          if (e.isIntersecting) {
-            const k = POSTS.findIndex((x) => x.id === e.target.dataset.id);
-            if (k >= 0) { current = k; mcard = e.target; history.replaceState(null, "", "#" + POSTS[k].id); }
-          }
-        });
-      }, { root: modal, threshold: 0.6 });
-      mbody.querySelectorAll(".post").forEach((c) => io.observe(c));
-    } else {
-      modal.classList.remove("asfeed");
-      mcard = card(p, true);
-      mbody.appendChild(mcard);
-      modal.scrollTop = 0;
+    chips();
+    const box = $("#days");
+    box.innerHTML = "";
+    TAGE.forEach((d) => box.appendChild(dayCard(d)));
+    // Dateien fuers Teilen vorladen, sobald ein Tag sichtbar ist (damit das Teilen-Menue sofort aufgeht)
+    if (canShareFiles && "IntersectionObserver" in window) {
+      const io = new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting && e.target.preload) { e.target.preload().catch(() => {}); io.unobserve(e.target); }
+      }), { rootMargin: "200px" });
+      box.querySelectorAll(".day").forEach((c) => c.preload && io.observe(c));
     }
-    if (location.hash !== "#" + p.id) history.replaceState(null, "", "#" + p.id);
-    const list = inSection().length ? inSection() : POSTS;
-    const k = list.indexOf(p);
-    $("#mprev").hidden = k <= 0;
-    $("#mnext").hidden = k < 0 || k >= list.length - 1;
   }
-  function closePost() {
-    if (io) { io.disconnect(); io = null; }
-    modal.classList.remove("asfeed");
-    modal.hidden = true;
-    mbody.innerHTML = "";
-    mcard = null;
-    document.body.style.overflow = "";
-    history.replaceState(null, "", location.pathname + location.search);
-  }
-  function step(d) {
-    const list = inSection();
-    const k = list.indexOf(POSTS[current]);
-    const n = list[k + d];
-    if (n) openPost(POSTS.indexOf(n));
-  }
-  $("#mclose").onclick = closePost;
-  $("#mback").onclick = closePost;
-  $("#mprev").onclick = () => step(-1);
-  $("#mnext").onclick = () => step(1);
-  modal.addEventListener("click", (e) => { if (e.target === modal) closePost(); });
-  document.addEventListener("keydown", (e) => {
-    if (modal.hidden) return;
-    if (e.key === "Escape") closePost();
-    else if (e.key === "ArrowRight") mcard && mcard.slide(1);
-    else if (e.key === "ArrowLeft") mcard && mcard.slide(-1);
-    else if (e.key === "ArrowDown") step(1);
-    else if (e.key === "ArrowUp") step(-1);
-  });
 
-  document.querySelectorAll(".vbtn").forEach((b) => (b.onclick = () => { view = b.dataset.view; render(); }));
+  function jump(smooth) {
+    let id = location.hash.slice(1);
+    if (!id) {
+      // ohne Link: zum heutigen Tag (bzw. zum naechsten Posttag) springen
+      const next = TAGE.find((d) => d.n >= heute && d.status !== "sonntag");
+      if (!heute || !next) return;
+      id = `tag-${pad(next.n)}`;
+    }
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+  }
 
-  stats();
   render();
-  function fromHash() {
-    const h = location.hash.slice(1);
-    if (!h) return;
-    const i = POSTS.findIndex((p) => p.id === h);
-    if (i >= 0 && i !== current) { section = POSTS[i].section; render(); openPost(i); }
-  }
-  window.addEventListener("hashchange", fromHash);
-  fromHash();
+  window.addEventListener("hashchange", () => jump(true));
+  requestAnimationFrame(() => jump(false));
 })();
