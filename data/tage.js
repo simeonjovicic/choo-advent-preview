@@ -186,7 +186,16 @@ window.TAGE = [
    "Yopokki 1+1 gratis",
    "Reispapier gratis ab €20"
   ],
-  "status": "in_arbeit"
+  "status": "fertig",
+  "slides": [
+   "tage/tag12/Choo_Tag12_1.jpg",
+   "tage/tag12/Choo_Tag12_2.jpg",
+   "tage/tag12/Choo_Tag12_3.jpg",
+   "tage/tag12/Choo_Tag12_4.jpg"
+  ],
+  "zip": "tage/tag12/Choo_Tag12.zip",
+  "zip_mb": 1.5,
+  "caption": "Tag 12 🎁🎁 Heute doppelt!\n1) Yopokki 1+1 gratis\n2) Reispapier gratis ab €20 Einkauf\n\nMorgen (Sonntag) haben wir geschlossen – am Montag geht's weiter!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Sa 12.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #yopokki #tteokbokki #reispapier"
  },
  {
   "n": 13,
@@ -288,7 +297,16 @@ window.TAGE = [
    "Mochi, beliebige Sorte, 3+1 gratis",
    "Eis –10 % (ShaoMei, Buono, Binggrae)"
   ],
-  "status": "in_arbeit"
+  "status": "fertig",
+  "slides": [
+   "tage/tag19/Choo_Tag19_1.jpg",
+   "tage/tag19/Choo_Tag19_2.jpg",
+   "tage/tag19/Choo_Tag19_3.jpg",
+   "tage/tag19/Choo_Tag19_4.jpg"
+  ],
+  "zip": "tage/tag19/Choo_Tag19.zip",
+  "zip_mb": 1.5,
+  "caption": "Tag 19 🎁🎁 Heute doppelt!\n1) Mochi 3+1 gratis – beliebige Sorte\n2) Eis –10 % (ShaoMei, Buono, Binggrae)\n\nMorgen (Sonntag) haben wir geschlossen – am Montag geht's weiter!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Sa 19.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #mochi #eis"
  },
  {
   "n": 20,
@@ -321,7 +339,15 @@ window.TAGE = [
   "angebote": [
    "Vegane Teigtaschen –10 %"
   ],
-  "status": "in_arbeit"
+  "status": "fertig",
+  "slides": [
+   "tage/tag22/Choo_Tag22_1.jpg",
+   "tage/tag22/Choo_Tag22_2.jpg",
+   "tage/tag22/Choo_Tag22_3.jpg"
+  ],
+  "zip": "tage/tag22/Choo_Tag22.zip",
+  "zip_mb": 1.0,
+  "caption": "Tag 22 🎁🥟\nHeute: Vegane Teigtaschen –10 %!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Di 22.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #vegan #dumplings #teigtaschen"
  },
  {
   "n": 23,
@@ -330,7 +356,15 @@ window.TAGE = [
   "angebote": [
    "Tiefkühl-Hot-Pot (Chiu Chow, Authentic, Meng Fu, Cheong Lee) –10 %"
   ],
-  "status": "in_arbeit"
+  "status": "fertig",
+  "slides": [
+   "tage/tag23/Choo_Tag23_1.jpg",
+   "tage/tag23/Choo_Tag23_2.jpg",
+   "tage/tag23/Choo_Tag23_3.jpg"
+  ],
+  "zip": "tage/tag23/Choo_Tag23.zip",
+  "zip_mb": 1.1,
+  "caption": "Tag 23 🎁🍲\nHeute: Tiefkühl-Hot-Pot –10 % – Chiu Chow, Authentic, Meng Fu und Cheong Lee!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Mi 23.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #hotpot"
  },
  {
   "n": 24,
@@ -339,6 +373,14 @@ window.TAGE = [
   "angebote": [
    "Bibigo Kimchi Ramyun 1+1 gratis"
   ],
-  "status": "in_arbeit"
+  "status": "fertig",
+  "slides": [
+   "tage/tag24/Choo_Tag24_1.jpg",
+   "tage/tag24/Choo_Tag24_2.jpg",
+   "tage/tag24/Choo_Tag24_3.jpg"
+  ],
+  "zip": "tage/tag24/Choo_Tag24.zip",
+  "zip_mb": 1.1,
+  "caption": "Tag 24 🎁🎄🍜\nFrohe Weihnachten! Zum Abschluss: Bibigo Kimchi Ramyun 1+1 gratis!\nDanke, dass ihr 24 Tage mit uns gefeiert habt! 🐼\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Do 24.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #bibigo #kimchi #weihnachten"
  }
 ];
