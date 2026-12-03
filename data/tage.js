@@ -236,7 +236,7 @@ window.TAGE = [
   ],
   "zip": "tage/tag15/Choo_Tag15.zip",
   "zip_mb": 1.0,
-  "caption": "Tag 15 🎁🥤\nHeute: Chinesische Cola gratis ab €15 Einkauf!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Di 15.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #cola"
+  "caption": "Tag 15 🎁🥤\nHeute: Chinesische Cola gratis ab €15 Einkauf!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Di 15.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #jiaduobao #cola"
  },
  {
   "n": 16,
