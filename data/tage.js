@@ -30,7 +30,7 @@ window.TAGE = [
    "tage/tag02/Choo_Tag02_3.jpg"
   ],
   "zip": "tage/tag02/Choo_Tag02.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 2 🎁🥤\nHeute: Mogu Mogu 1+1 gratis – kauf eine Flasche, die zweite gibt's dazu!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Mi 2.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #mogumogu"
  },
  {
@@ -64,7 +64,7 @@ window.TAGE = [
    "tage/tag04/Choo_Tag04_3.jpg"
   ],
   "zip": "tage/tag04/Choo_Tag04.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 4 🎁🥭\nHeute: Konjac Jelly Mango & Pfirsich 1+1 gratis!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Fr 4.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #konjacjelly"
  },
  {
@@ -83,7 +83,7 @@ window.TAGE = [
    "tage/tag05/Choo_Tag05_4.jpg"
   ],
   "zip": "tage/tag05/Choo_Tag05.zip",
-  "zip_mb": 1.4,
+  "zip_mb": 1.5,
   "caption": "Tag 5 🎁🎁 Heute doppelt!\n1) Cokoc –50 % auf alle Sorten: Pineapple, Green Grape, Peelable Mixed, 5D Halloween, 5D Easter, Coconut Latte\n2) Pocky Choco Mint gratis ab €29 Einkauf\n\nMorgen (Sonntag) haben wir geschlossen – am Montag geht's weiter!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Sa 5.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #cokoc #pocky"
  },
  {
@@ -107,7 +107,7 @@ window.TAGE = [
    "tage/tag07/Choo_Tag07_3.jpg"
   ],
   "zip": "tage/tag07/Choo_Tag07.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 7 🎁🧀\nHeute: Na Cheese Cream gratis ab €25 Einkauf!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Mo 7.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #orion #nacheese"
  },
  {
@@ -158,7 +158,7 @@ window.TAGE = [
    "tage/tag10/Choo_Tag10_3.jpg"
   ],
   "zip": "tage/tag10/Choo_Tag10.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 10 🎁🌶️\nHeute: Laoganma Chili-Öl –20 %!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Do 10.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #laoganma #chilioil"
  },
  {
@@ -175,7 +175,7 @@ window.TAGE = [
    "tage/tag11/Choo_Tag11_3.jpg"
   ],
   "zip": "tage/tag11/Choo_Tag11.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 11 🎁🥩\nHeute: Bibigo K-BBQ Ramyun gratis ab €15 Einkauf!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Fr 11.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #bibigo #ramyun #kfood"
  },
  {
@@ -218,7 +218,7 @@ window.TAGE = [
    "tage/tag14/Choo_Tag14_3.jpg"
   ],
   "zip": "tage/tag14/Choo_Tag14.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 14 🎁🧃\nHeute: JiaDuoBao gratis ab €15 Einkauf!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Mo 14.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #jiaduobao"
  },
  {
@@ -235,7 +235,7 @@ window.TAGE = [
    "tage/tag15/Choo_Tag15_3.jpg"
   ],
   "zip": "tage/tag15/Choo_Tag15.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 15 🎁🥤\nHeute: Chinesische Cola gratis ab €15 Einkauf!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Di 15.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #jiaduobao #cola"
  },
  {
@@ -252,7 +252,7 @@ window.TAGE = [
    "tage/tag16/Choo_Tag16_3.jpg"
   ],
   "zip": "tage/tag16/Choo_Tag16.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 16 🎁🍇\nHeute: Konjac Jelly Traube & Litschi gratis ab €15 Einkauf!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Mi 16.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #konjacjelly"
  },
  {
@@ -269,7 +269,7 @@ window.TAGE = [
    "tage/tag17/Choo_Tag17_3.jpg"
   ],
   "zip": "tage/tag17/Choo_Tag17.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 17 🎁🌻\nHeute: ChaCha Sonnenblumenkerne gratis ab €15 Einkauf!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Do 17.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #chacha #sonnenblumenkerne"
  },
  {
@@ -305,7 +305,7 @@ window.TAGE = [
    "tage/tag19/Choo_Tag19_4.jpg"
   ],
   "zip": "tage/tag19/Choo_Tag19.zip",
-  "zip_mb": 1.5,
+  "zip_mb": 1.6,
   "caption": "Tag 19 🎁🎁 Heute doppelt!\n1) Mochi 3+1 gratis – beliebige Sorte\n2) Eis –10 % (ShaoMei, Buono, Binggrae)\n\nMorgen (Sonntag) haben wir geschlossen – am Montag geht's weiter!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Sa 19.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #mochi #eis"
  },
  {
@@ -329,7 +329,7 @@ window.TAGE = [
    "tage/tag21/Choo_Tag21_3.jpg"
   ],
   "zip": "tage/tag21/Choo_Tag21.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 21 🎁🍵\nHeute: Yamama Matcha-Pulver (40 g) –20 %!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Mo 21.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #matcha #yamama"
  },
  {
@@ -346,7 +346,7 @@ window.TAGE = [
    "tage/tag22/Choo_Tag22_3.jpg"
   ],
   "zip": "tage/tag22/Choo_Tag22.zip",
-  "zip_mb": 1.0,
+  "zip_mb": 1.1,
   "caption": "Tag 22 🎁🥟\nHeute: Vegane Teigtaschen –10 %!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Di 22.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #vegan #dumplings #teigtaschen"
  },
  {
@@ -363,7 +363,7 @@ window.TAGE = [
    "tage/tag23/Choo_Tag23_3.jpg"
   ],
   "zip": "tage/tag23/Choo_Tag23.zip",
-  "zip_mb": 1.1,
+  "zip_mb": 1.2,
   "caption": "Tag 23 🎁🍲\nHeute: Tiefkühl-Hot-Pot –10 % – Chiu Chow, Authentic, Meng Fu und Cheong Lee!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Mi 23.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #hotpot"
  },
  {
@@ -380,7 +380,7 @@ window.TAGE = [
    "tage/tag24/Choo_Tag24_3.jpg"
   ],
   "zip": "tage/tag24/Choo_Tag24.zip",
-  "zip_mb": 1.1,
+  "zip_mb": 1.2,
   "caption": "Tag 24 🎁🎄🍜\nFrohe Weihnachten! Zum Abschluss: Bibigo Kimchi Ramyun 1+1 gratis!\nDanke, dass ihr 24 Tage mit uns gefeiert habt! 🐼\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Do 24.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #bibigo #kimchi #weihnachten"
  }
 ];
