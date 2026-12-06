@@ -107,8 +107,8 @@ window.TAGE = [
    "tage/tag07/Choo_Tag07_3.jpg"
   ],
   "zip": "tage/tag07/Choo_Tag07.zip",
-  "zip_mb": 1.1,
-  "caption": "Tag 7 🎁🧀\nHeute: Na Cheese Cream gratis ab €25 Einkauf!\n\nSo holst du's dir:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Teile diesen Post in deiner Story und markiere uns\n3️⃣ Zeig die Story an der Kassa\n\n🛍️ Jeden Tag dazu: Choo Sackerl gratis ab €10 Einkauf\nNur heute (Mo 7.12.) gültig · 1× pro Person · solange der Vorrat reicht\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien\n\n#choofoodstore #chooasiamarket #adventskalender #advent #wien #naschmarkt #asiasupermarkt #orion #nacheese"
+  "zip_mb": 1.0,
+  "caption": "Tag 7 🧀 Na Cheese Cream GRATIS – ab €25 Einkauf, nur heute (Mo 7.12.)!\nWeiche Kekse mit Käsecreme aus Korea – perfekt zum Kaffee ☕\n\nSo einfach geht's:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Zeig diesen Post an der Kassa – fertig!\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien (am Naschmarkt)\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #orion #nacheese #koreansnacks"
  },
  {
   "n": 8,
