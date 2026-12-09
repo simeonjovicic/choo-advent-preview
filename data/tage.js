@@ -195,7 +195,7 @@ window.TAGE = [
    "tage/tag12/Choo_Tag12_5.jpg"
   ],
   "zip": "tage/tag12/Choo_Tag12.zip",
-  "zip_mb": 2.0,
+  "zip_mb": 1.9,
   "caption": "Tag 12 🎁 Heute doppelt (Sa 12.12.)! 🎁🎁\n1) Yopokki 1+1 gratis\n2) Reispapier gratis ab €20 Einkauf\n\nMorgen (Sonntag) haben wir geschlossen – am Montag geht's weiter!\n\nSo einfach geht's:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Zeig diesen Post an der Kassa – fertig!\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien (am Naschmarkt)\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #yopokki #tteokbokki #reispapier #sommerrollen"
  },
  {
@@ -287,7 +287,7 @@ window.TAGE = [
    "tage/tag18/Choo_Tag18_3.jpg"
   ],
   "zip": "tage/tag18/Choo_Tag18.zip",
-  "zip_mb": 1.2,
+  "zip_mb": 1.1,
   "caption": "Tag 18 🍇 Oishi Grape oder Melon GRATIS – ab €15 Einkauf, nur heute (Fr 18.12.)!\nFruchtiger Grüntee, gut gekühlt am besten 🍇🍈\n\nSo einfach geht's:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Zeig diesen Post an der Kassa – fertig!\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien (am Naschmarkt)\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #oishi #greentea"
  },
  {
@@ -307,7 +307,7 @@ window.TAGE = [
    "tage/tag19/Choo_Tag19_5.jpg"
   ],
   "zip": "tage/tag19/Choo_Tag19.zip",
-  "zip_mb": 2.1,
+  "zip_mb": 1.9,
   "caption": "Tag 19 🎁 Heute doppelt (Sa 19.12.)! 🎁🎁\n1) Mochi 3+1 gratis – beliebige Sorte\n2) Eis –10 % (ShaoMei, Buono, Binggrae)\n\nMorgen (Sonntag) haben wir geschlossen – am Montag geht's weiter!\n\nSo einfach geht's:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Zeig diesen Post an der Kassa – fertig!\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien (am Naschmarkt)\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #mochi #eis #matcha"
  },
  {
@@ -365,7 +365,7 @@ window.TAGE = [
    "tage/tag23/Choo_Tag23_3.jpg"
   ],
   "zip": "tage/tag23/Choo_Tag23.zip",
-  "zip_mb": 1.3,
+  "zip_mb": 1.2,
   "caption": "Tag 23 🍲 Tiefkühl-Hot-Pot –10 % – nur heute (Mi 23.12.)!\nChiu Chow, Authentic, Meng Fu und Cheong Lee – alles für den Feiertags-Hot-Pot 🍲\n\nSo einfach geht's:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Zeig diesen Post an der Kassa – fertig!\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien (am Naschmarkt)\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #hotpot"
  },
  {
@@ -382,7 +382,7 @@ window.TAGE = [
    "tage/tag24/Choo_Tag24_3.jpg"
   ],
   "zip": "tage/tag24/Choo_Tag24.zip",
-  "zip_mb": 1.3,
+  "zip_mb": 1.2,
   "caption": "Tag 24 🎄 Frohe Weihnachten! 🎄 Zum Abschluss: Bibigo Kimchi Ramyun 1+1 GRATIS – nur heute (Do 24.12.)!\nDanke, dass ihr 24 Tage mit uns gefeiert habt! 🐼\n\nSo einfach geht's:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Zeig diesen Post an der Kassa – fertig!\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien (am Naschmarkt)\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #bibigo #kimchi #weihnachten"
  }
 ];
