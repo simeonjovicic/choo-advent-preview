@@ -195,7 +195,7 @@ window.TAGE = [
    "tage/tag12/Choo_Tag12_5.jpg"
   ],
   "zip": "tage/tag12/Choo_Tag12.zip",
-  "zip_mb": 1.9,
+  "zip_mb": 2.0,
   "caption": "Tag 12 🎁 Heute doppelt (Sa 12.12.)! 🎁🎁\n1) Yopokki 1+1 gratis\n2) Reispapier gratis ab €20 Einkauf\n\nMorgen (Sonntag) haben wir geschlossen – am Montag geht's weiter!\n\nSo einfach geht's:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Zeig diesen Post an der Kassa – fertig!\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien (am Naschmarkt)\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #yopokki #tteokbokki #reispapier #sommerrollen"
  },
  {
@@ -307,7 +307,7 @@ window.TAGE = [
    "tage/tag19/Choo_Tag19_5.jpg"
   ],
   "zip": "tage/tag19/Choo_Tag19.zip",
-  "zip_mb": 1.9,
+  "zip_mb": 2.0,
   "caption": "Tag 19 🎁 Heute doppelt (Sa 19.12.)! 🎁🎁\n1) Mochi 3+1 gratis – beliebige Sorte\n2) Eis –10 % (ShaoMei, Buono, Binggrae)\n\nMorgen (Sonntag) haben wir geschlossen – am Montag geht's weiter!\n\nSo einfach geht's:\n1️⃣ Folge @choo.asiamarket\n2️⃣ Zeig diesen Post an der Kassa – fertig!\n\n📍 Choo Foodstore · Linke Wienzeile 54, 1060 Wien (am Naschmarkt)\nNur heute gültig · 1× pro Person · solange der Vorrat reicht\n\n#choofoodstore #chooasiamarket #adventskalender #wien #naschmarkt #asiasupermarkt #mochi #eis #matcha"
  },
  {
